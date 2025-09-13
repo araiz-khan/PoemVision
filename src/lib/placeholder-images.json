@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "poem-vision-hero",
+      "description": "A misty mountain landscape at sunrise, evoking a sense of calm and inspiration.",
+      "imageUrl": "https://picsum.photos/seed/poem-vision/1280/720",
+      "imageHint": "misty mountain"
+    }
+  ]
 }
